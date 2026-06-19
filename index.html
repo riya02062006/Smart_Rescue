@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Disaster Rescue AI Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+</head>
+<body>
+
+<h1>🚁 Disaster Rescue AI Dashboard</h1>
+
+<div class="container">
+
+    <input type="file" id="upload" accept="image/*">
+    <button onclick="processImage()">Process Image</button>
+
+    <p id="loading" style="display:none;">📡 Receiving live drone feed...</p>
+    <p class="counter" id="count"></p>
+
+    <div class="grid">
+        <div>
+            <h3>Drone Feed</h3>
+            <img id="inputImage">
+        </div>
+
+        <div>
+            <h3>AI Detection Output</h3>
+            <canvas id="canvas"></canvas>
+        </div>
+    </div>
+
+    <div class="analytics">
+        <h3>📊 Analytics</h3>
+        <p id="high"></p>
+        <p id="medium"></p>
+        <p id="safe"></p>
+    </div>
+
+    <div class="results">
+        <h3>Detection Results</h3>
+        <ul id="resultList"></ul>
+    </div>
+
+    <div class="map">
+        <h3>📍 Rescue Map</h3>
+        <div id="map"></div>
+    </div>
+
+</div>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
